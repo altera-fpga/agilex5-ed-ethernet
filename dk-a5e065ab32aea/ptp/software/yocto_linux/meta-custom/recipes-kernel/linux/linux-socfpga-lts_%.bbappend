@@ -1,6 +1,7 @@
 KERNEL_REPO = "git://github.com/altera-fpga/linux-socfpga.git"
 SRCREV = "${AUTOREV}"
 LINUX_VERSION = "6.18.37"
+LINUX_VERSION_EXTENSION = "-SED-Ethernet-PTP-Agilex5"
 KBRANCH = "socfpga-6.18.37-lts-ethernet-sed"
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
