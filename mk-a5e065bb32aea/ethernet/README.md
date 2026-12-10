@@ -22,10 +22,10 @@ The Ethernet System Example Design demonstrates 1-port 10GbE on the Agilex™ 5 
 
 ## Documentations
 
-- **Title**: Design and Build Readme  
-  **URL**: [./README.md](./README.md)
-- **Title**: Software / Yocto Build Readme  
-  **URL**: [./software/yocto_linux/README.md](./software/yocto_linux/README.md)
+- **Title**: Design and Build Readme
+**URL**: https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/mk-a5e065bb32aea/ethernet/README.md
+- **Title**: Software / Yocto Build Readme
+**URL**: https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/mk-a5e065bb32aea/ethernet/software/yocto_linux/README.md
 
 ## Dependency
 

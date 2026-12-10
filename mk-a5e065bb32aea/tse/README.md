@@ -17,7 +17,7 @@ The primary components in the design are:
 - GTS reset sequencing (`gts_reset_sequencer`, `srd_rst_ctrl`) and IOPLL clocking
 - User CSR space
 
-![Intel Agilex 5 TSE Ethernet System Example Design block diagram](./SM_TSE_Ethernet_block_diagram.png)
+![Intel Agilex 5 TSE Ethernet System Example Design block diagram](https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/mk-a5e065bb32aea/tse/SM_TSE_Ethernet_block_diagram.png)
 
 Important features of the design include:
 
@@ -39,12 +39,12 @@ Important features of the design include:
 
 ## Documentations
 
-- **Title**: Design and Build Readme  
-  **URL**: [README.md](./README.md)
-- **Title**: Hardware Build (synth)  
-  **URL**: [synth/README.md](./synth/README.md)
-- **Title**: Software / Yocto Build Readme  
-  **URL**: [software/yocto_linux/README.md](./software/yocto_linux/README.md)
+- **Title**: Design and Build Readme
+**URL**: https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/mk-a5e065bb32aea/tse/README.md
+- **Title**: Hardware Build (synth)
+**URL**: https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/mk-a5e065bb32aea/tse/synth/README.md
+- **Title**: Software / Yocto Build Readme
+**URL**: https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/mk-a5e065bb32aea/tse/software/yocto_linux/README.md
 
 ## Dependency
 

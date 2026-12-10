@@ -19,10 +19,10 @@ The 2-port 10G PTP System Example Design demonstrates IEEE 1588v2 with hardware 
 
 ## Documentations
 
-- **Title**: Design and Build Readme  
-  **URL**: [./README.md](./README.md)
-- **Title**: Software / Yocto Build Readme  
-  **URL**: [./software/yocto_linux/README.md](./software/yocto_linux/README.md)
+- **Title**: Design and Build Readme
+**URL**: https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/dk-a5e065bb32aea/ptp/README.md
+- **Title**: Software / Yocto Build Readme
+**URL**: https://github.com/altera-fpga/agilex5-ed-ethernet/blob/rel/26.3/dk-a5e065bb32aea/ptp/software/yocto_linux/README.md
 
 ## Dependency
 
